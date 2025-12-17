@@ -1,16 +1,20 @@
-## Hi there 👋
+## 👋 Hi, I'm Meghana Rajamuri
 
-<!--
-**meghanarajamuri/meghanarajamuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Graduate | Aspiring Software Engineer  
+💻 Interested in AI, Machine Learning & Web Development  
 
-Here are some ideas to get you started:
+### 🔧 Skills
+- Python
+- Java
+- SQL
+- HTML & CSS
+- Basics of Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Projects
+- Automatic Speech Recognition
+- Student Feedback Sentiment Analysis
+
+### 📫 Contact
+- Email: meghanarajamuri@gmail.com
+- GitHub: https://github.com/meghanarajamuri
+
